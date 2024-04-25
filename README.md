@@ -1,7 +1,7 @@
 # prefect-jupyter
 
 > [!WARNING]
-> `prefect-jupyter` is no longer actively maintained by PrefectHQ. For more details, please see the [Maintenance Status](#maintenance-status) section below.
+> `prefect-jupyter` is no longer actively maintained. For more details, please see the [Maintenance Status](#maintenance-status) section below.
 
 <p align="center">
     <!--- Insert a cover image here -->
